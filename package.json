@@ -1,7 +1,7 @@
 {
   "name": "login-logic",
   "version": "1.0.0",
-  "description": "토스 스타일의 모던한 로그인/회원가입 시스템",
+  "description": "모던한 로그인/회원가입 인증 시스템",
   "main": "js/toss-auth.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
