@@ -2,8 +2,8 @@
 demo.html
 demo.css
 
-# Screenshots (로컬 참고용, GitHub에는 제외)
-screenshots/
+# Screenshots (자동 생성된 스크린샷, GitHub에 포함)
+# screenshots/
 
 # System files
 .DS_Store

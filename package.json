@@ -4,7 +4,10 @@
   "description": "모던한 로그인/회원가입 인증 시스템",
   "main": "js/toss-auth.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "capture": "node capture-screenshots.js",
+    "video": "node capture-video.js",
+    "demo": "open demo.html"
   },
   "keywords": [
     "login",
@@ -19,7 +22,8 @@
     "jquery": "^2.1.0"
   },
   "devDependencies": {
-    "@playwright/test": "^1.55.0"
+    "@playwright/test": "^1.55.0",
+    "playwright": "^1.55.0"
   },
   "repository": {
     "type": "git",

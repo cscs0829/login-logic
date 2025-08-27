@@ -86,7 +86,49 @@ npm install
 ```bash
 # 로컬 서버 실행 (예: Live Server)
 # 또는 브라우저에서 demo.html 직접 열기
+npm run demo
 ```
+
+### 4. 스크린샷 자동 캡처
+```bash
+# 모든 단계별 스크린샷 자동 캡처
+npm run capture
+
+# 동영상 녹화 (선택사항)
+npm run video
+```
+
+## 📸 스크린샷 갤러리
+
+### 🏠 메인 페이지
+![메인 페이지](screenshots/01-main-page.png)
+*로그인/회원가입 인증 시스템의 메인 데모 페이지*
+
+### ✨ 기능 개요
+![기능 개요](screenshots/02-features-overview.png)
+*구현된 주요 기능들을 한눈에 볼 수 있는 기능 카드들*
+
+### 🔐 인증 모달
+![이메일 입력 단계](screenshots/03-email-input-step.png)
+*이메일 입력으로 시작하는 스마트 인증 시스템*
+
+### 📱 반응형 디자인
+
+#### 모바일 (375x667)
+![모바일 반응형](screenshots/04-mobile-responsive.png)
+*모바일 디바이스에서 최적화된 사용자 경험*
+
+#### 태블릿 (768x1024)
+![태블릿 반응형](screenshots/05-tablet-responsive.png)
+*태블릿 디바이스에서의 중간 크기 레이아웃*
+
+#### 데스크톱 (1920x1080)
+![데스크톱 반응형](screenshots/06-desktop-responsive.png)
+*데스크톱에서의 전체 화면 최적화*
+
+### 🧪 테스트 시나리오
+![테스트 시나리오](screenshots/07-test-scenarios.png)
+*다양한 테스트 케이스와 사용법 가이드*
 
 ## 🧪 데모 및 테스트
 
